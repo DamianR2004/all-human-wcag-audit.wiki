@@ -44,8 +44,8 @@ De koppen zijn ook niet semantisch, zo wordt er op sommige plekken alleen maar g
 
 voorbeeld:
 
-<h4 id="XBAUFRU" style="text-align: center;"><span style="color: #ffffff;">iPhone 15 Pro</span></h4>
-<h2 id="hallo" style="text-align: center;"><span style="color: #ffffff;">Titanium.</span></h2>
+<h? id="XBAUFRU" style="text-align: center;"><span style="color: #ffffff;">iPhone 15 Pro</span></h4>
+<h? id="hallo" style="text-align: center;"><span style="color: #ffffff;">Titanium.</span></h2>
 
 
 8: Lijsten bevatten niet alleen li elementen voor de lijst
@@ -66,3 +66,5 @@ voorbeeld:
     srclang="en"
     src="captions/vtt/sintel-en.vtt"
     default />
+
+.
