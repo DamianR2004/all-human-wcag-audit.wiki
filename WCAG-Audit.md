@@ -1,3 +1,6 @@
+# Lighthouse Test # 
+
+
 Ik heb de lighthouse test uitgevoerd op de website van Amac, dit heb ik gedaan omdat ik er zelf werk. Uit de test bleek dat de website een score van 66 kreeg op het gebied van accessibility. Dit waren de 9
 errors
 
@@ -65,6 +68,31 @@ voorbeeld:
     kind="subtitles"
     srclang="en"
     src="captions/vtt/sintel-en.vtt"
-    default />```
+    default />
+```
 
 .
+
+# Start with the keyboard # 
+
+Eerst heb ik de keyboard test gedaan door middel van het tabben door de website. Met de tab test zijn er geen focus-borders in deze site, ik heb dit wel op andere websites geprobeerd en die deden het gewoon. Dus daar gaat het al snel fout. het enige wat ik te zien krijg is een kapot zoekmenu deze zorgt er waarschijnlijk ook voor dat er niks te zien is. De site probeert wel van element te wisselen aangezien er steeds dingen verschuiven, alleen dan zonder de focus box. Ik heb alle links proberen te tellen en het lijkt erop dat hij wel alles kan vinden. Hieronder heb ik een plaatje toegevoegd.  
+
+<img width="1512" alt="Scherm­afbeelding 2023-10-17 om 14 05 36" src="https://github.com/DamianR2004/all-human-wcag-audit/assets/144007686/1ae2600b-3ebe-4fb9-ac2d-f635c874745b">
+
+
+
+# Try it with a screen reader # 
+
+Daarnaast heb ik ook nog een screenreader test uitgevoerd door middel van VoiceOver. Tot mijn verbazing werkte dit best goed. Zo werkte de header voor de helft ( alleen de winkelwagen en de inlogpagina werkten niet), een groot deel van de links werken ook en de footer zelfs helemaal. Maar ook hier waren er weer verschillende problemen namelijk:
+
+1. De navbar werkt bijna niet
+
+De navbar had veel problemen tijdens het lezen met de screenreader. Hij kon alleen de productgroep "Mac" lezen en de searchbar. De rest van de productgroepen kon hij niet zien/lezen.
+
+2. Grootste problemen bij "Nieuw van Apple"
+
+Bij deze categorie waren dan weer meer problemen, zo zitten er links in de witruimte verstopt. Dit zijn: vergelijken, winkelmand en favorieten. Voor mensen die normaal kunnen zien is dit geen probleem aangezien deze alleen verschijnt als er overheen gehoverd wordt. Maar voor slechtzienden is dit wel een probleem, de screenreader leest deze links op maar deze zijn niet te klikken. 
+
+# Interactive elements en headings and landmarks # 
+
+Hier heb nog even naar de heading binnen de site gekeken. Ook hier waren weer problemen omdat de website niet om volgorde werkt. Er zijn bijna geen h1 en h2 elementen te vinden, vooral h4 en h6. Dit zorgt er ook voor dat deze site geen goede semantische structuur heeft. 
