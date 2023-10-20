@@ -96,3 +96,15 @@ Bij deze categorie waren dan weer meer problemen, zo zitten er links in de witru
 # Interactive elements en headings and landmarks # 
 
 Hier heb nog even naar de heading binnen de site gekeken. Ook hier waren weer problemen omdat de website niet om volgorde werkt. Er zijn bijna geen h1 en h2 elementen te vinden, vooral h4 en h6. Dit zorgt er ook voor dat deze site geen goede semantische structuur heeft. 
+
+# WCAG Audit presentatie # 
+
+Hier heb ik mijn feedback van Tom over de WCAG Audit presentatie neergezet. Ik heb op de volgende 2 punten feedback gehad.
+
+1. Gebruik van alt-test is niet altijd nodig
+
+Als eerste punt binnen de lighthouse test heb ik benoemd dat er te weinig alt tekst wordt gebruikt binnen de website. Maar in sommige gevallen is dit niet nodig. Zo is er geen alt tekst bij een plaatje van het filiaal Rotterdam Lijnbaan. Dit is ook niet nodig aangezien er al een tekst onder staat waar het filiaal staat en het adres ervan. Dus zou het betekenen dat er 2 keer hetzelfde wordt opgenoemd en dat kan verwarrend zijn.
+
+2. Iets meer informatie bij Headings en Landmarks
+
+Tenslotte kan ik iets meer informatie opschrijven bij het stukje over de headings en landmarks. Daar heb ik nu nog iets te weinig neergezet dus dat ga ik nog even aanpassen.
